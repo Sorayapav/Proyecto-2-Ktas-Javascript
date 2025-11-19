@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+.album-list {
+  list-style-type: none; 
+  padding: 0;
+  margin: 20px;
+}
+
+.album-list li {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  margin-bottom: 5px;
+  padding: 10px;
+  border-radius: 4px;
+}
